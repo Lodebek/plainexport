@@ -1,0 +1,17 @@
+{
+  "name": "qbo-browser-extensions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manifest V3 browser extensions for QuickBooks Online by Lodebek Computer Services LLC",
+  "scripts": {
+    "test": "node --test extensions/*/test/*.test.mjs",
+    "test:e2e": "node e2e/offline.test.mjs",
+    "test:live": "node e2e/live-qbo.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/build.mjs --zip",
+    "assets": "node scripts/generate-store-assets.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

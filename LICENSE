@@ -1,0 +1,12 @@
+Copyright (c) 2026 Lodebek Computer Services LLC. All Rights Reserved.
+
+Source-Available License (Inspection Only)
+
+Permission is hereby granted to view, clone, and build this repository locally solely for the purpose of inspecting code quality, security, and privacy compliance (including verifying that no financial or user data is transmitted off-device).
+
+Without prior written permission from Lodebek Computer Services LLC, you may NOT:
+1. Redistribute, sell, sublicense, or commercially host this software or any derivative work.
+2. Package or publish modified or unmodified versions of this extension to the Chrome Web Store, Microsoft Edge Add-ons, Mozilla Add-ons (AMO), or any other software marketplace.
+3. Remove or alter the Lodebek Computer Services LLC copyright, branding, contact, or Intuit Inc. non-affiliation notices.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

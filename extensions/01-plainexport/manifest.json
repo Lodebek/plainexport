@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "PlainExport for QuickBooks Online",
+  "short_name": "PlainExport",
+  "version": "0.1.0",
+  "homepage_url": "https://plainexport.lodebek.com/qbo/",
+  "description": "Export QuickBooks Online reports as clean CSV or paste straight into Google Sheets with real numbers. 100% local in your browser.",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "PlainExport for QuickBooks Online",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.qbo.intuit.com/*"
+      ],
+      "js": [
+        "shared/config.js",
+        "shared/qbo-observer.js",
+        "src/cleaner.js",
+        "src/extractor.js",
+        "src/content.js"
+      ],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

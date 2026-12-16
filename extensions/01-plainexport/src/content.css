@@ -1,0 +1,93 @@
+[data-lodebek-ext="plainexport"] {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #0f172a;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-pill-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #182740;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-pill-brand {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: #5eead4;
+  padding: 0 4px 0 2px;
+  user-select: none;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-btn {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-btn-primary {
+  background: #14b8a6;
+  color: #042f2e;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-btn-primary:hover {
+  background: #2dd4bf;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-btn-secondary {
+  background: #334155;
+  color: #f8fafc;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-btn-secondary:hover {
+  background: #475569;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-close {
+  border: 0;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1;
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-close:hover {
+  color: #f8fafc;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-status {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-status-ok {
+  background: #0f766e;
+  color: #f0fdfa;
+}
+
+[data-lodebek-ext="plainexport"] .ce-qbo-status-warn {
+  background: #92400e;
+  color: #fffbeb;
+}

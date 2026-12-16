@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlainExport for QuickBooks Online</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <header class="popup-header">
+      <div class="header-title-group">
+        <img src="../icons/icon.svg" alt="PlainExport logo" class="header-icon" width="24" height="24">
+        <div>
+          <h1 class="header-title">PlainExport</h1>
+          <p class="header-subtitle">for QuickBooks Online</p>
+        </div>
+      </div>
+      <span class="local-badge">100% Local</span>
+    </header>
+
+    <section id="status-card" class="status-card status-checking">
+      <div id="status-title" class="status-title">Checking current tab...</div>
+      <div id="status-detail" class="status-detail">Looking for a QuickBooks Online report table.</div>
+    </section>
+
+    <section class="actions">
+      <button id="btn-csv" type="button" class="btn btn-primary" disabled>
+        Download Clean CSV
+      </button>
+      <button id="btn-tsv" type="button" class="btn btn-secondary" disabled>
+        Copy for Google Sheets
+      </button>
+    </section>
+
+    <div id="feedback-banner" class="feedback-banner" hidden></div>
+
+    <section class="options-card">
+      <h2 class="options-heading">Cleaning Options</h2>
+      <label class="option-row">
+        <input id="opt-strip-currency" type="checkbox" checked>
+        <span>Strip $ &amp; commas (real numbers)</span>
+      </label>
+      <label class="option-row">
+        <input id="opt-parent-section" type="checkbox" checked>
+        <span>Add Parent Section column</span>
+      </label>
+      <label class="option-row">
+        <input id="opt-exclude-zero" type="checkbox">
+        <span>Exclude $0.00 rows</span>
+      </label>
+      <label class="option-row">
+        <input id="opt-exclude-total" type="checkbox">
+        <span>Exclude subtotal &amp; total rows</span>
+      </label>
+    </section>
+
+    <section id="soft-banner" class="soft-banner" hidden>
+      <div class="soft-banner-head">
+        <strong id="soft-banner-title" class="soft-banner-title"></strong>
+        <button id="soft-banner-close" type="button" class="soft-banner-close" aria-label="Dismiss message">&times;</button>
+      </div>
+      <p id="soft-banner-body" class="soft-banner-body"></p>
+      <a id="soft-banner-cta" class="soft-banner-link" target="_blank" rel="noopener noreferrer"></a>
+    </section>
+
+    <footer id="branding-footer"></footer>
+  </main>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/branding-footer.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
