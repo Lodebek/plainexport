@@ -12,11 +12,11 @@
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/dlidgockmhmegpmjphheffmmehefjakl"><strong>Install for Chrome (Live)</strong></a>
   &nbsp;•&nbsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/fgpelafagbcecjgaijjjehafjejkndml"><strong>Install for Edge (Live)</strong></a>
+  &nbsp;•&nbsp;
   <a href="https://plainexport.lodebek.com/qbo/"><strong>Website</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://addons.mozilla.org/firefox/addon/plainexport-qbo/">Firefox (In Review)</a>
-  &nbsp;•&nbsp;
-  <a href="https://microsoftedge.microsoft.com/addons/detail/fgpelafagbcecjgaijjjehafjejkndml">Edge (In Review)</a>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/plainexport-for-quickbooks-onl/">Firefox (In Review)</a>
 </p>
 
 ---
@@ -57,7 +57,7 @@ Bookkeepers and finance teams shouldn't have to trust a black box with accountin
 **Outgrew manual exports?** If you're exporting QuickBooks reports every week and want **custom QuickBooks-to-Google-Sheets pipelines, CRM/billing integrations, or practical AI workflow automation** built around how your business actually runs, talk to us:
 
 - **Start a conversation:** [lodebek.com/#contact](https://lodebek.com/#contact)
-- **Book a call:** [Google Calendar Booking](https://calendar.app.google/UXYpsHiPh6dFmb4K7)
+- **Book a call:** [Google Calendar Booking](https://calendar.app.google/7bYzzMbRyf5PDDdr9)
 - **Email:** [sales@lodebek.com](mailto:sales@lodebek.com) · **Support:** [plainexport.lodebek.com/qbo/support/](https://plainexport.lodebek.com/qbo/support/) · **Privacy Policy:** [plainexport.lodebek.com/qbo/privacy/](https://plainexport.lodebek.com/qbo/privacy/)
 
 ---
